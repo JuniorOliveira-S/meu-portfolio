@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junior Oliveira | Portfólio T.I.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --accent: #3b82f6;
+            --light: #f8fafc;
+            --text: #334155;
+            --whatsapp: #25d366;
+            --email-color: #ea4335;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .profile-title {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+        .profile-subtitle {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+
+        .contact-bar {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.7rem 1.2rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-github { background: #333; color: white; }
+        .btn-linkedin { background: #0077b5; color: white; }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            filter: brightness(1.1);
+        }
+
+        .section {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--dark);
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: #475569;
+            text-align: justify;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+            margin-top: 1.5rem;
+        }
+
+        .skill-tag {
+            background: #f1f5f9;
+            padding: 8px;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Seção de Contato com realce nos ícones */
+        .footer-contact {
+            text-align: center;
+            padding: 2.5rem 0;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 3rem;
+        }
+
+        .footer-contact p {
+            font-size: 1rem;
+            color: #475569;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .footer-contact a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .footer-contact a:hover {
+            color: var(--primary);
+        }
+
+        /* Realce específico dos ícones */
+        .icon-email { color: var(--email-color); }
+        .icon-whatsapp { color: var(--whatsapp); }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #f1f5f9;
+            color: #94a3b8;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 600px) {
+            .profile-title { font-size: 2rem; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 class="profile-title">Junior Oliveira</h1>
+    <p class="profile-subtitle">Especialista em Tecnologia da Informação</p>
+    
+    <div class="contact-bar">
+        <a href="https://github.com/JuniorOliveira-S" target="_blank" class="btn btn-github">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/junior-oliveira-06b451ab/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B94BtQe%2BeQh2OXdUK%2Bkgkdg%3D%3D" target="_blank" class="btn btn-linkedin">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+    </div>
+</header>
+
+<div class="container">
+    <section class="section">
+        <h2>Sobre Profissional</h2>
+        <p class="about-text">
+            Profissional de Tecnologia da Informação com sólido histórico na implementação de soluções resilientes e arquiteturas inovadoras. 
+            Minha atuação é pautada pela convergência entre eficiência operacional e entrega de valor tangível ao negócio. 
+            Sou movido pelo aprendizado contínuo e pela exploração de tecnologias emergentes, buscando transformar desafios 
+            complexos em oportunidades de otimização e modernização tecnológica.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Expertise Técnica</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Gestão de T.I.</div>
+            <div class="skill-tag">Inovação Digital</div>
+            <div class="skill-tag">Infraestrutura</div>
+            <div class="skill-tag">Desenvolvimento</div>
+            <div class="skill-tag">Cloud Computing</div>
+            <div class="skill-tag">Segurança de Dados</div>
+            <div class="skill-tag">Suporte Avançado</div>
+            <div class="skill-tag">Resolução de Problemas</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Repositórios e Projetos</h2>
+        <p>Acesse meu ecossistema de desenvolvimento para visualizar códigos, automações e estudos técnicos.</p>
+        <a href="https://github.com/junioroliveira?tab=repositories" target="_blank" style="color: var(--primary); font-weight: bold; text-decoration: none;">
+            Explorar Repositórios no GitHub <i class="fas fa-external-link-alt"></i>
+        </a>
+    </section>
+
+    <div class="footer-contact">
+        <p>
+            <i class="far fa-envelope icon-email"></i> 
+            <a href="mailto:JuniorOliveira.s@live.com">JuniorOliveira.s@live.com</a>
+        </p>
+        <p>
+            <i class="fab fa-whatsapp icon-whatsapp"></i> 
+            <a href="https://wa.me/5543991455907" target="_blank">+55 43 99145-5907</a>
+        </p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Junior Oliveira | Ibiporã - PR e Região</p>
+</footer>
+
+</body>
+</html>
